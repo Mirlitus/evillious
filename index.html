@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crimson Messenger: Clôture of Yellow</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <h1>Crimson Messenger</h1>
+        <p>Тёмное фэнтези во вселенной Evillious • Роль: Аллен/Алексиэль</p>
+      </div>
+      <div class="meta">
+        <span id="chapterTag">Пролог</span>
+        <span id="timeTag">~ 0 мин</span>
+      </div>
+    </header>
+
+    <section id="chat" class="chat" aria-live="polite"></section>
+
+    <section id="choicePanel" class="choices"></section>
+
+    <footer class="controls">
+      <button id="nextBtn">Продолжить</button>
+      <button id="saveBtn">Сохранить</button>
+      <button id="loadBtn">Загрузить</button>
+      <button id="restartBtn" class="danger">Начать заново</button>
+    </footer>
+  </main>
+
+  <template id="messageTpl">
+    <article class="message">
+      <div class="message-head">
+        <strong class="sender"></strong>
+        <span class="stamp"></span>
+      </div>
+      <p class="it"></p>
+      <div class="translation hidden">
+        <p class="ru"></p>
+      </div>
+      <button class="toggle-translation">Показать перевод</button>
+    </article>
+  </template>
+
+  <template id="lockTpl">
+    <section class="lock-screen">
+      <h2>Экран заблокирован</h2>
+      <p class="it"></p>
+      <div class="translation hidden">
+        <p class="ru"></p>
+      </div>
+      <button class="toggle-translation">Показать перевод</button>
+      <div class="lock-choices"></div>
+    </section>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
